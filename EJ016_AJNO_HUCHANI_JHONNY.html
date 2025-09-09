@@ -1,0 +1,57 @@
+<html><!-- Inicio del documento HTML -->
+
+<head><!-- Información de la página -->
+    <title>Registro de Mascota</title><!-- Título de la pestaña -->
+<!-- Estilos CSS --><style>
+        body {
+            background-color: #e0e0e0; /* Fondo de toda la página */
+            font-family: Arial, sans-serif; /* Fuente básica */
+        }
+        table {
+            background-color: #ffffff; /* Fondo de la tabla */
+            border: 2px solid #000000; /* Borde de la tabla */
+            border-collapse: collapse; /* Bordes unidos */
+            margin: 50px auto; /* Centrar tabla */
+            padding: 10px; /* Espaciado interno */
+        }
+        td {
+            border: 1px solid #333; /* Borde de celdas */
+            padding: 8px; /* Espaciado interno en celdas */
+        }
+    </style><!-- Cierre de estilos -->
+</head><!-- Cierre de la sección head -->
+
+<body><!-- Contenido visible -->
+    <h2><!-- Subtítulo -->
+        Formulario de Registro de Mascota
+    </h2><!-- Cierre de subtítulo -->
+
+    <table><!-- Tabla para ingresar datos -->
+        <tr>
+            <td>Nombre mascota:</td><!-- Celda etiqueta -->
+            <td><input type="text" name="nombre"></td><!-- Celda campo -->
+        </tr>
+        <tr>
+            <td>Edad:</td>
+            <td><input type="number" name="edad"></td>
+        </tr>
+        <tr>
+            <td>Raza:</td>
+            <td><input type="text" name="raza"></td>
+        </tr>
+        <tr>
+            <td>Color:</td>
+            <td><input type="text" name="color"></td>
+        </tr>
+        <tr>
+            <td>Peso (kg):</td>
+            <td><input type="number" name="peso" step="0.1"></td>
+        </tr>
+        <tr>
+            <td colspan="2"><input type="submit" value="Registrar"></td><!-- Botón ocupa 2 columnas -->
+        </tr>
+    </table><!-- Cierre de tabla -->
+
+</body><!-- Cierre del cuerpo -->
+
+</html><!-- Fin del documento -->
